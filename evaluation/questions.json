@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What is a Kubernetes Pod?",
+    "expected_refusal": false,
+    "expected_keywords": ["Pod"],
+    "expected_source_contains": "/concepts/workloads/pods"
+  },
+  {
+    "question": "What is a Kubernetes Deployment used for?",
+    "expected_refusal": false,
+    "expected_keywords": ["Deployment"],
+    "expected_source_contains": "/controllers/deployment"
+  },
+  {
+    "question": "What is the difference between liveness and readiness probes?",
+    "expected_refusal": false,
+    "expected_keywords": ["liveness", "readiness"],
+    "expected_source_contains": "/liveness-readiness-startup-probes"
+  },
+  {
+    "question": "When should you use a startup probe in Kubernetes?",
+    "expected_refusal": false,
+    "expected_keywords": ["startup"],
+    "expected_source_contains": "probes"
+  },
+  {
+    "question": "What is a Kubernetes Service and how does it target Pods?",
+    "expected_refusal": false,
+    "expected_keywords": ["Service", "Pod"],
+    "expected_source_contains": "/services-networking/service"
+  },
+  {
+    "question": "How do you configure an HTTP liveness probe on a Pod?",
+    "expected_refusal": false,
+    "expected_keywords": ["httpGet"],
+    "expected_source_contains": "/configure-liveness-readiness-probes"
+  },
+  {
+    "question": "What is a ConfigMap in Kubernetes and should it be used for confidential data?",
+    "expected_refusal": false,
+    "expected_keywords": ["ConfigMap"],
+    "expected_source_contains": "/concepts/configuration/configmap"
+  },
+  {
+    "question": "What are the benefits of making a ConfigMap immutable?",
+    "expected_refusal": false,
+    "expected_keywords": ["immutable"],
+    "expected_source_contains": "/concepts/configuration/configmap"
+  },
+  {
+    "question": "What is the default Kubernetes Secret type if no type is specified?",
+    "expected_refusal": false,
+    "expected_keywords": ["Opaque"],
+    "expected_source_contains": "/concepts/configuration/secret"
+  },
+  {
+    "question": "How are Kubernetes Secrets stored by default in etcd?",
+    "expected_refusal": false,
+    "expected_keywords": ["unencrypted"],
+    "expected_source_contains": "/secret"
+  },
+  {
+    "question": "Who won the FIFA World Cup?",
+    "expected_refusal": true
+  },
+  {
+    "question": "What is the capital of Japan?",
+    "expected_refusal": true
+  },
+  {
+    "question": "How do you package and install Kubernetes applications using Helm charts?",
+    "expected_refusal": true
+  },
+  {
+    "question": "How does Argo CD sync Git repositories to a Kubernetes cluster?",
+    "expected_refusal": true
+  },
+  {
+    "question": "How do you configure Istio traffic shifting between service versions?",
+    "expected_refusal": true
+  }
+]
